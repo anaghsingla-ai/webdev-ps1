@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+#navbar{
+    background-color:black ;
+    height: 40px;
+    width: 2000px;
+}
+#cses{
+    display: inline-block;
+    position: absolute;
+    top: 0px;
+left: 300px;
+    
+}
+#login{
+    display: inline-block;
+    position: absolute;
+    top: 10px;
+    right: 350px;
+    color: white;
+    line-height: normal;
+    font-size: 20px;
+}
+h1{
+position: relative;
+left: 200px;
+top: 20px;
+}
+#hr1{
+    position: relative;
+    left: 200px;
+}
+#box{
+    position: relative;
+    height: 147px;
+    width: 625px;
+    border: 2px solid black;
+    left: 200px;
+    top: 10px;
+}
+#submit{
+    position: relative;
+    left: 200px;
+    top:10px
+     ;
+}
+footer{
+    position: relative;
+    top: 8px;
+    left: 200px;
+    font-size: 25px;}

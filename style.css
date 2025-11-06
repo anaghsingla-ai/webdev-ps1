@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+#navbar{
+    background-color:black ;
+    height: 40px;
+    width: 2000px;
+}
+#cses{
+    display: inline-block;
+    position: absolute;
+    top: 0px;
+left: 300px;
+    
+}
+#login{
+    display: inline-block;
+    position: absolute;
+    top: 10px;
+    right: 350px;
+    color: white;
+    line-height: normal;
+    font-size: 20px;
+}
+h1{
+    position: relative;
+    left: 300px;
+    top: 20px;
+    font-family: verdana, sans-serif;;
+}
+section{
+    position: absolute;
+    top: 115px;
+    left: 300px;
+}
+hr{
+    position: relative;
+    top: 5px;
+}
+
+#container{
+    position: relative;
+    display: flex;
+    height: 600px;
+    width: 1000px;
+    background-color: white;
+    flex-direction: row;
+    flex-wrap:wrap ;
+    align-items: center;
+    left: 300px;
+    top: 80px;
+    font-family: verdana, sans-serif;;
+    font-size: 14px;
+    
+}
+.bag{
+    height: 280px;
+    width: 456px;
+}
+#bag1{
+
+}
+#bag2{
+position: relative;
+left: 10px;
+}
+#bag3{
+    position: relative;
+}
+#bag4{
+    position: relative;
+    left: 10px;
+}
+#pre{
+    font-size: 20px;
+}
+#pre2{
+    font-size: 20px;
+}
